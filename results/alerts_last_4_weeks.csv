@@ -1,0 +1,6 @@
+rank,site,rule,severity,metric,impact_gbp_per_week,action
+1,Hackney Central,Overstaffing vs covers,High,"Mon, Tue, Wed: hours +22% vs staffing standard",645.92,"Cut or move hours on Mon, Tue, Wed; align the rota to forecast covers."
+2,Canary Wharf Kiosk,Creeping spoilage,High,Spoilage 2.3% of sales vs 0.9% baseline (2.5x),251.98,"Check fridge temperatures, delivery volumes vs shelf life and date labelling."
+3,Hackney Central,Labour % above target,Medium,Labour 31.0% vs target 30%,405.03,Review the rota against forecast covers; trim hours on the quietest shifts first.
+4,Canary Wharf Kiosk,Food waste above target,Medium,Waste 3.8% of sales vs target 3.5%,72.05,"Audit prep sheets, stock rotation and portion sizes; log waste by category daily."
+5,Stratford High St,Understaffing vs covers,Medium,"Fri, Sat: hours -16% vs staffing standard (23.8 h/week short)",,"Add cover on Fri, Sat peak periods; check ticket times and guest complaints."

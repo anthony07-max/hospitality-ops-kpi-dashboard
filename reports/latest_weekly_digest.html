@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Weekly Ops Brief - week 26</title>
+<style>
+ body { font-family: -apple-system, Segoe UI, Helvetica, Arial, sans-serif; background:#f4f6f8; margin:0; color:#1d2433; }
+ .wrap { max-width: 860px; margin: 24px auto; background:#fff; border-radius:10px; overflow:hidden; box-shadow:0 1px 4px rgba(0,0,0,.08); }
+ header { background:#1f4e79; color:#fff; padding:22px 28px; }
+ header h1 { margin:0 0 4px; font-size:22px; }
+ header p { margin:0; opacity:.85; }
+ .note { background:#fff4d6; color:#6b4e00; padding:10px 28px; font-size:13px; font-weight:600; }
+ section { padding: 8px 28px 16px; }
+ h2 { font-size:16px; margin:18px 0 10px; }
+ .cards { display:flex; flex-wrap:wrap; gap:10px; }
+ .card { flex:1 1 140px; border:1px solid #e3e7ec; border-radius:8px; padding:10px 12px; }
+ .lbl { font-size:12px; color:#5b6575; }
+ .val { font-size:22px; font-weight:700; margin:2px 0; }
+ .chg { font-size:12px; } .tgt { font-size:11px; color:#5b6575; margin-top:2px; }
+ .good { color:#1d7a46; } .bad { color:#b00020; } .flat { color:#5b6575; }
+ table { width:100%; border-collapse:collapse; font-size:13px; }
+ th, td { padding:7px 8px; border-bottom:1px solid #e9edf1; text-align:right; }
+ th:first-child, td:first-child { text-align:left; }
+ th { background:#f4f6f8; font-weight:600; }
+ ul.alerts { list-style:none; padding:0; }
+ ul.alerts li { padding:10px 0; border-bottom:1px solid #eef1f4; font-size:14px; }
+ .sev { color:#fff; font-size:11px; padding:2px 7px; border-radius:10px; margin-right:6px; }
+ .act { color:#3b4556; }
+ footer { padding:14px 28px 22px; font-size:12px; color:#6b7280; }
+</style>
+</head>
+<body>
+<div class="wrap">
+ <header>
+  <h1>Weekly Ops Brief: week 26</h1>
+  <p>Monday 14 December to Sunday 20 December 2026 &middot; Stratford High St, Hackney Central, Canary Wharf Kiosk</p>
+ </header>
+ <div class="note">SYNTHETIC / EXAMPLE DATA - three fictional East London sites. Not real restaurant data.</div>
+ <section>
+  <h2>Headline KPIs (all sites)</h2>
+  <div class="cards"><div class="card"><div class="lbl">Revenue</div><div class="val">£115,902</div><div class="chg bad">-5.1% vs last week</div></div><div class="card"><div class="lbl">Labour % of sales</div><div class="val">28.0%</div><div class="chg good">-0.4 pp vs last week</div><div class="tgt">Target &lt;= 30%</div></div><div class="card"><div class="lbl">Sales per labour hour</div><div class="val">£48.78</div><div class="chg good">+1.7% vs last week</div></div><div class="card"><div class="lbl">Food waste % of sales</div><div class="val">3.0%</div><div class="chg bad">+0.1 pp vs last week</div><div class="tgt">Target &lt;= 3.5%</div></div><div class="card"><div class="lbl">Prime cost %</div><div class="val">57.2%</div><div class="chg good">-0.2 pp vs last week</div><div class="tgt">Food + labour</div></div></div>
+ </section>
+ <section>
+  <h2>By site</h2>
+  <table>
+   <tr><th>Site</th><th>Revenue</th><th>WoW</th><th>Labour %</th><th>SPLH</th><th>Rota variance</th><th>Waste %</th><th>Prime cost %</th></tr>
+   <tr><td>Canary Wharf Kiosk</td><td>£15,355</td><td>-23.6%</td><td class="good">28.8%</td><td>£45.96</td><td>-1.4%</td><td class="bad">4.3%</td><td>60.6%</td></tr><tr><td>Hackney Central</td><td>£43,402</td><td>-2.9%</td><td class="bad">30.7%</td><td>£45.48</td><td>-0.4%</td><td class="good">3.1%</td><td>59.8%</td></tr><tr><td>Stratford High St</td><td>£57,146</td><td>-0.3%</td><td class="good">25.7%</td><td>£52.56</td><td>-0.8%</td><td class="good">2.7%</td><td>54.4%</td></tr>
+  </table>
+ </section>
+ <section>
+  <h2>Top 3 alerts (rules run on the last 4 weeks)</h2>
+  <ul class="alerts"><li><span class="sev" style="background:#b00020">High</span> <strong>Hackney Central: Overstaffing vs covers.</strong> Mon, Tue, Wed: hours +22% vs staffing standard. <em>Impact: £646/week.</em><br><span class="act">Action: Cut or move hours on Mon, Tue, Wed; align the rota to forecast covers.</span></li><li><span class="sev" style="background:#b00020">High</span> <strong>Canary Wharf Kiosk: Creeping spoilage.</strong> Spoilage 2.3% of sales vs 0.9% baseline (2.5x). <em>Impact: £252/week.</em><br><span class="act">Action: Check fridge temperatures, delivery volumes vs shelf life and date labelling.</span></li><li><span class="sev" style="background:#b26a00">Medium</span> <strong>Hackney Central: Labour % above target.</strong> Labour 31.0% vs target 30%. <em>Impact: £405/week.</em><br><span class="act">Action: Review the rota against forecast covers; trim hours on the quietest shifts first.</span></li></ul>
+ </section>
+ <section>
+  <h2>Savings opportunities</h2>
+  <ul><li>Hackney Central: bringing labour from 31.3% to 30% saves about £2,254/month; cutting waste by 20% saves about £1,051/month.</li><li>Stratford High St: cutting waste by 20% saves about £1,160/month.</li><li>Canary Wharf Kiosk: cutting waste by 20% saves about £553/month.</li><li>All sites combined: £5,019/month, £60,223/year (run-rate from the last 8 weeks).</li></ul>
+ </section>
+ <footer>Generated automatically by src/weekly_digest.py. In production this brief is scheduled for Monday morning and emailed or posted to Slack.</footer>
+</div>
+</body>
+</html>
