@@ -1,5 +1,7 @@
 # Automated Hospitality Sales, Rota & Waste KPI Dashboard
 
+**Live dashboard:** [https://hospitality-ops-kpi-dashboard.onrender.com](https://hospitality-ops-kpi-dashboard.onrender.com) (hosted free on Render; it may take up to a minute to wake after idle time)
+
 > **All data in this project is synthetic / example data.** It covers three fictional East London sites
 > (Stratford High St, Hackney Central and Canary Wharf Kiosk) over 26 weeks, generated with a fixed seed.
 > No real restaurant's data is used.
